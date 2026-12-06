@@ -1,3 +1,4 @@
+import java.util.Arrays;
 import java.util.Scanner;
 
 public class PZ {
@@ -183,15 +184,45 @@ public class PZ {
         System.out.print("Гіпотенуза =    "+c);
          */
 
-        /*ЗАВАДННЯ 24
+        /* ЗАВАДННЯ 24
         System.out.println("Введіть число");
         int n = scanner.nextInt();
         int a = (int) (Math.random() * n);
         System.out.println(a);
          */
 
+        /* ЗАВАДННЯ 25
+        int[] zet = {2,4,1,6,9};
+        int sum = zet[0]+zet[4];
+        System.out.println(sum);
+         */
+
+        /* ЗАВАДННЯ 26
+        int[] a = new int [10];
+        for (int i = 0; i < a.length; i++) {
+            a[i] = (i);
+        }
+        System.out.println(Arrays.toString(a));
+         */
+
+
+        /* ЗАВДАННЯ 27
+        double[] adam = {4.4,2.3,1.6,6.7,8.3};
+        double total = 0;
+        for (double num : adam);{
+            total +=
+         */
+
+        int age = 20;
+        String status = (age >= 18) ? "Доступ дозволено" : "Доступ заборонено";
+
+
+
+
+        
+
+    }
 
 
 
     }
-}
